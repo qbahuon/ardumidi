@@ -1,3 +1,4 @@
 piano clavier yamaha ypt-300
 sortie midi cable 2 fils, rouge 3.30 - noir 0v
 blindage de la prise pas relié
+arduino nano modèle chinois - usb c
